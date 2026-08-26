@@ -92,25 +92,9 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
   height: 100%;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: 36px;
 }
-
-.wordmark {
-  display: grid;
-  place-items: center;
-  width: 38px;
-  height: 38px;
-  color: white;
-  background: var(--ink);
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 750;
-  text-decoration: none;
-}
-
-.wordmark:hover { color: white; background: var(--green-dark); }
 
 .site-nav {
   display: flex;
@@ -541,7 +525,7 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
 .footer-links a { color: var(--muted); font-weight: 650; }
 
 @media (max-width: 900px) {
-  .header-inner { grid-template-columns: auto 1fr auto; }
+  .header-inner { grid-template-columns: 1fr auto; }
   .menu-button {
     display: flex;
     width: 38px;
@@ -576,7 +560,7 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
   .site-nav.is-open { transform: translateX(0); visibility: visible; }
   .site-nav a { font-family: Georgia, "Times New Roman", serif; font-size: 28px; }
   .site-nav a::after { display: none; }
-  .menu-button { grid-column: 3; grid-row: 1; }
+  .menu-button { grid-column: 2; grid-row: 1; }
 
   .hero-inner { grid-template-columns: 1fr 260px; gap: 48px; min-height: 600px; }
   .hero h1 { font-size: 62px; }
