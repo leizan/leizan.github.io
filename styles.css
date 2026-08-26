@@ -424,6 +424,7 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
 }
 
 .publication-year-group[hidden] { display: none; }
+.publication-year-items, .publication-main { min-width: 0; }
 
 .publication-year {
   padding-top: 34px;
@@ -482,7 +483,9 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
 .education-list article > a { color: var(--green-dark); font-size: 13px; font-weight: 700; white-space: nowrap; }
 
 .recognition {
+  display: block;
   margin: 52px 0 0 56px;
+  background: transparent;
   border-top: 1px solid var(--line-dark);
 }
 
@@ -491,7 +494,9 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
   grid-template-columns: 150px 1fr;
   gap: 40px;
   align-items: baseline;
+  min-height: 0;
   padding: 26px 0;
+  background: transparent;
   border-bottom: 1px solid var(--line);
 }
 
