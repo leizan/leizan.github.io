@@ -50,6 +50,11 @@ img { display: block; max-width: 100%; }
 
 p, h1, h2, h3, figure, dl, dd { margin: 0; }
 
+.chinese-name {
+  font-size: 0.55em;
+  font-weight: 400;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
