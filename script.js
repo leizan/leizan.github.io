@@ -3,6 +3,7 @@ const navigation = document.querySelector('[data-nav]');
 const header = document.querySelector('[data-header]');
 const filterButtons = document.querySelectorAll('[data-filter]');
 const publications = document.querySelectorAll('[data-category]');
+const publicationYearGroups = document.querySelectorAll('[data-year-group]');
 const noResults = document.querySelector('[data-no-results]');
 const navLinks = document.querySelectorAll('.site-nav a');
 const sections = document.querySelectorAll('main section[id]');
@@ -38,6 +39,12 @@ filterButtons.forEach((button) => {
       const shouldShow = selectedFilter === 'all' || categories.includes(selectedFilter);
       publication.hidden = !shouldShow;
       if (shouldShow) visibleCount += 1;
+    });
+
+    publicationYearGroups.forEach((group) => {
+      const hasVisiblePublication = [...group.querySelectorAll('[data-category]')]
+        .some((publication) => !publication.hidden);
+      group.hidden = !hasVisiblePublication;
     });
 
     noResults.hidden = visibleCount !== 0;
